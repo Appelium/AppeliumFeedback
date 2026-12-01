@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppeliumFeedbackKit",
-            url: "https://api.appelium.com/files/public/sdks/AppeliumFeedbackKit/6.1.1.zip",
-            checksum: "e3eab61b0cc86b595b038f5833bf86d861ebca00890c2acd90238886bfa0ea49"
+            url: "https://api.appelium.com/files/public/sdks/AppeliumFeedbackKit/6.1.2.zip",
+            checksum: "21b7241136cdda0cea0ce7a07662424292b97ce87de5b4c80d4845a00b8d129d"
         )
     ]
 )
