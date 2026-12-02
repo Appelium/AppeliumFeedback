@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "AppeliumFeedback",
     platforms: [
-        .iOS("16.0")
+        .iOS("15.0")
     ],
     products: [
         .library(name: "AppeliumFeedbackKit", targets: ["AppeliumFeedbackKit"])
@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppeliumFeedbackKit",
-            url: "https://api.appelium.com/files/public/sdks/AppeliumFeedbackKit/6.1.2.zip",
-            checksum: "21b7241136cdda0cea0ce7a07662424292b97ce87de5b4c80d4845a00b8d129d"
+            url: "https://api.appelium.com/files/public/sdks/AppeliumFeedbackKit/6.1.3.zip",
+            checksum: "654d3812b25341cfd3cd931d49122ebfc2cd7bbf92cbfac6367f5dbb81847608"
         )
     ]
 )
